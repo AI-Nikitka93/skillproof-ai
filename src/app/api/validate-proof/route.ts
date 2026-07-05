@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { buildMissionPack, defaultProofInputs, validateProofPack } from "@/lib/strategy";
 import { getServerSession } from "next-auth/next";
-import { authOptions } from "../auth/[...nextauth]/route";
+import { authOptions } from "@/lib/auth";
 
 async function enrichWithGithubData(proofInputs: Record<string, string>) {
   const enriched = { ...proofInputs };

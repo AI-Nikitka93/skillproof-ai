@@ -4,6 +4,14 @@
 
 > **Agentic lab for verifiable learning, evidence-based skill proof, and hackathon-ready portfolio packs.**
 
+<br>
+
+**🚀 [Experience SkillProof AI Live](https://skillproof-ai-zeta.vercel.app)**
+
+<br>
+
+<img src="./docs/screenshots/01-mission.png" alt="SkillProof AI Dashboard Screenshot" width="800" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+
 </div>
 
 ---

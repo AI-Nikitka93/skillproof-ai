@@ -1,0 +1,280 @@
+https://futureai-global-hackthon.devpost.com/
+
+FutureAI Global Hackathon 2026
+Join developers worldwide to build the next generation of AI innovations.
+Join hackathon
+Who can participate
+Above legal age of majority in country of residence
+Students only
+Companies/professional organizations excluded from participation
+All countries/territories, excluding standard exceptions 
+View full rules
+33 days to deadline
+View schedule
+
+Deadline
+
+5 июл. 2026 г. @ 2:30pm GMT+3 
+Online
+Public
+3 non-cash prizes	63 participants
+Innovation Hacks
+Beginner Friendly Machine Learning/AI Open Ended
+🌍 FutureAI Global Hackathon 2026
+Welcome to FutureAI Global Hackathon 2026 — a worldwide online AI innovation challenge bringing together students, developers, designers, and creators to shape the future using Artificial Intelligence.
+
+This hackathon is designed to inspire participants to build impactful AI-powered solutions that solve real-world problems across industries such as healthcare, education, productivity, sustainability, accessibility, and more.
+
+Whether you're an experienced AI engineer or just starting your journey, this event is beginner-friendly and open to all creative minds ready to innovate.
+
+For complete details regarding registration, prizes, submission requirements, judging criteria, certificates, timelines, and FAQs, visit:
+
+🌐 https://futureai.lokeshloki.in/
+
+Communication & Updates
+Stay connected and receive important updates:
+
+👉 Join our WhatsApp Group:
+
+https://chat.whatsapp.com/KGXnfaaHjt7AzQx4I5MIKk
+
+ 
+
+🚀 What to Expect
+• Build cutting-edge AI projects
+
+• Collaborate with global participants
+
+• Learn emerging AI technologies
+
+• Showcase your innovation
+
+• Gain recognition and certificates
+
+• Compete for exciting prizes
+
+🔥 Tracks & Themes
+🤖 AI Agents & Automation
+
+🏥 Healthcare AI
+
+📚 Education AI
+
+⚡ Productivity AI
+
+🎨 Generative AI
+
+🌱 Sustainability AI
+
+🌍 Open Innovation
+
+💡 Problem Statements
+• How can AI improve human productivity?
+
+• Build AI solutions for real-world social challenges.
+
+• Create autonomous AI systems that assist humans.
+
+• Design the future of education using AI.
+
+• Explore how Generative AI can transform industries.
+
+🌐 Who Can Participate?
+• Students worldwide
+
+• Developers
+
+• Designers
+
+• AI Enthusiasts
+
+• Beginners are welcome
+
+🎯 Why Join?
+• Global exposure
+
+• Build your portfolio
+
+• Network with innovators
+
+• Win prizes & certificates
+
+• Learn and experiment with AI
+
+Let’s build the future together with AI.
+Requirements
+📌 What to Build
+Participants must build an original AI-powered project during the hackathon period. Projects can be web apps, mobile apps, AI agents, automation tools, chatbots, healthcare solutions, productivity tools, or any innovative AI-based system.
+
+📌 What to Submit
+Each submission must include:
+
+• Project Title
+
+• Project Description
+
+• GitHub Repository
+
+• Demo Video
+
+• Screenshots
+
+• Technologies Used
+
+• Team Information
+
+Optional:
+• Presentation deck
+
+• Live demo link
+
+⚠️ Projects must be functional and demonstrate clear innovation and technical implementation.
+Prizes
+3 non-cash prizes
+Winner – FutureAI Champion
+1 winner
+Emergent AI – 100 Credits
+Devpost Verified Winner Badge
+Premium Valid Certificate
+Global Recognition on FutureAI Global Hackathon 2026
+
+Runner-up Award
+1 winner
+Premium Valid Certificate
+Devpost Verified Badge
+Runner-up Recognition Award
+
+Best Innovation Award
+1 winner
+Best Innovation Recognition
+Premium Valid Certificate
+Devpost Verified Badge
+
+Devpost Achievements
+Submitting to this hackathon could earn you:
+
+
+X Hackathons
+ level 4
+
+Hackathon Winner
+ level 1
+
+Dual Boot Winner
+Judges
+KARTHICKKUMAR S
+KARTHICKKUMAR S
+AI Engineer
+
+Swarnamalya Mohan
+Swarnamalya Mohan
+Senior AI/ML Advisor at FedEx
+
+ARAVINTH S
+ARAVINTH S
+AI - Engineer
+
+Praveen Coppa
+Praveen Coppa
+Workspace AI Platform Engineer at Google specializing in enterprise AI solutions@Google
+
+Prakshal Doshi
+Prakshal Doshi
+Software Engineer – AI Infrastructure & MLOps/Apple
+
+Mihir Shelar
+Mihir Shelar
+Senior Technical Program Manager/Amazon
+
+Xingpeng Xiao
+Xingpeng Xiao
+Software Engineering Manager@Disney
+
+Kaushik Reddy Pamulaparthy
+Kaushik Reddy Pamulaparthy
+Staff Data Scie@Cloudera
+
+Panagiotis Coutoulas
+Panagiotis Coutoulas
+Enterprise AI Systems / Senior Product Manager@ASAPP
+
+Judging Criteria
+Innovation – 30%
+How unique and creative the idea is, including originality and problem-solving approach.
+Technical Complexity – 25%
+Evaluation of implementation quality, AI integration, architecture, APIs, and technical execution.
+Real-world Impact – 20%
+How effectively the solution solves real-world problems and its practical usefulness.
+UI/UX – 15%
+Assessment of design quality, user experience, accessibility, and overall interface.
+Presentation – 10%
+Quality of demo, documentation, explanation, and clarity of project presentation.
+
+
+
+🚀 Introduction
+FutureAI Global Hackathon 2026 is a global online AI innovation challenge designed to bring together students, developers, designers, and creators from around the world to build impactful AI-powered solutions.
+
+Participants are encouraged to explore the limitless possibilities of Artificial Intelligence, solve real-world problems, and showcase their innovation on a global stage.
+
+For complete details regarding registration, prizes, submission requirements, judging criteria, certificates, timelines, and FAQs, visit:
+
+🌐 https://futureai.lokeshloki.in/
+🛠 Tools & Technologies
+Participants may use any programming language, framework, API, cloud platform, database, or AI model.
+
+Recommended Technologies:
+• OpenAI API
+• Gemini API
+• Claude API
+• Hugging Face
+• TensorFlow
+• PyTorch
+• LangChain
+• React
+• Next.js
+• Node.js
+• FastAPI
+• Firebase
+• Supabase
+• MongoDB
+• PostgreSQL
+• Vercel
+• Netlify
+
+💡 Inspiration
+Build innovative AI-powered solutions that create meaningful impact in areas such as:
+
+• AI Agents & Automation
+• Generative AI
+• Healthcare AI
+• Education AI
+• Productivity AI
+• Sustainability AI
+• Open Innovation
+
+There is no fixed problem statement. Participants are free to develop any original AI-based solution that addresses a real-world challenge.
+
+📅 Important Dates
+• Registration Opens: May 29, 2026
+• Hackathon Begins: May 29, 2026
+• Submission Deadline: July 5, 2026
+• Judge Evaluation: July 6 – July 12, 2026
+• Winners Announcement: July 13, 2026
+
+🏆 Participant Benefits
+• Premium Participation Certificate
+• Devpost Verified Badge
+• Global Recognition
+• Portfolio Enhancement
+• Networking Opportunities
+• Hands-on AI Development Experience
+
+🔗 Quick Links
+Official Website:
+https://futureai.lokeshloki.in/
+Devpost Registration:
+https://futureai-global-hackthon.devpost.com/
+Organizer:
+Lokesh M
+https://lokeshloki.in/

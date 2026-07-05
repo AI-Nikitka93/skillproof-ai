@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-07-05T07:50:38.035Z",
+  "root": "M:\\Projects\\Konkurs\\FutureAI Global Hackathon 2026",
+  "score": 100,
+  "passCount": 6,
+  "warnCount": 0,
+  "failCount": 0,
+  "items": [
+    {
+      "id": "required-files",
+      "label": "Required source and evidence files",
+      "status": "pass",
+      "evidence": "13 required files exist.",
+      "next": "Keep strategy, app routes, APIs, and evidence docs in the repo before public push."
+    },
+    {
+      "id": "package-scripts",
+      "label": "Reproducible package scripts",
+      "status": "pass",
+      "evidence": "license=MIT; missing scripts=none.",
+      "next": "Keep MIT license and all QA scripts available for judges and CI."
+    },
+    {
+      "id": "contest-truth",
+      "label": "Contest truth contract",
+      "status": "pass",
+      "evidence": "criteriaWeightTotal=100; required public fields=present; teamMax=4.",
+      "next": "Refresh Devpost before final submission and keep official requirements machine-readable."
+    },
+    {
+      "id": "screenshots",
+      "label": "Submission screenshots",
+      "status": "pass",
+      "evidence": "8/8 screenshots present; small=0.",
+      "next": "Regenerate screenshots after any visible UI change."
+    },
+    {
+      "id": "demo-video",
+      "label": "Local MP4 demo draft",
+      "status": "pass",
+      "evidence": "video=h264; audio=aac; subtitles=mov_text; duration=36.32s.",
+      "next": "After public links exist, record and review the final uploaded video; this local draft is not the final Devpost URL."
+    },
+    {
+      "id": "narrative-consistency",
+      "label": "Submission narrative consistency",
+      "status": "pass",
+      "evidence": "Submission package includes artifact audit, strict jury, evidence map, proof-signal validation, and external NO-GO wording.",
+      "next": "Keep markdown, app surface, and audit APIs aligned before final video recording."
+    }
+  ],
+  "demoVideo": {
+    "path": "docs/demo-video/skillproof-demo-subtitled.mp4",
+    "durationSeconds": 36.32,
+    "sizeBytes": 1598349,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "subtitleCodec": "mov_text"
+  },
+  "externalBoundary": [
+    "Public GitHub URL is not proven by local artifact audit.",
+    "Uploaded final demo video URL is not proven by local artifact audit.",
+    "Student eligibility is not proven by local artifact audit.",
+    "Final Devpost refresh is not proven by local artifact audit."
+  ]
+}

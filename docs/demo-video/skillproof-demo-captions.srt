@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:04,358
+AI makes answers cheap. SkillProof AI proves applied capability.
+
+2
+00:00:04,358 --> 00:00:09,080
+Mission agent turns a learner goal into a bounded project.
+
+3
+00:00:09,080 --> 00:00:15,981
+Proof Lab collects repository, demo, reflection, evaluation, and integrity evidence.
+
+4
+00:00:15,981 --> 00:00:22,155
+Validation converts proof nodes into pass, warn, fail, and an integrity score.
+
+5
+00:00:22,155 --> 00:00:27,603
+Strategy and Export turn the work into Devpost-ready narrative.
+
+6
+00:00:27,603 --> 00:00:32,688
+Submission console keeps local-ready and external gates honest.
+
+7
+00:00:32,688 --> 00:00:34,867
+Strict jury stress test names the score, risks, and final blockers.
+
+8
+00:00:34,867 --> 00:00:36,320
+Artifact audit checks real files, scripts, screenshots, and MP4 metadata.

@@ -1,0 +1,98 @@
+{
+  "event": {
+    "name": "FutureAI Global Hackathon 2026",
+    "officialDevpostUrl": "https://futureai-global-hackthon.devpost.com/",
+    "officialSiteUrl": "https://futureai.lokeshloki.in/",
+    "format": "online",
+    "visibility": "public",
+    "snapshotDate": "2026-06-04"
+  },
+  "timeline": {
+    "devpostRulesHackathonBegins": "2026-06-01",
+    "resourcesHackathonBegins": "2026-05-29",
+    "submissionDeadlineIst": "2026-07-05T17:00:00+05:30",
+    "submissionDeadlineGmt3": "2026-07-05T14:30:00+03:00",
+    "deadlinePolicy": "Use the Devpost operational deadline, 2026-07-05 17:00 IST, as the final cutoff. The official landing bundle was observed with a 17:30 IST note, so submit before the stricter Devpost time.",
+    "judgingPeriod": "2026-07-06 to 2026-07-12",
+    "winnersAnnounced": "2026-07-13"
+  },
+  "eligibility": {
+    "studentsOnly": true,
+    "requiresCurrentEnrollment": true,
+    "companiesExcluded": true,
+    "ageRequirement": "Above legal age of majority in country of residence",
+    "territoryNote": "All countries/territories, excluding standard exceptions"
+  },
+  "team": {
+    "minSize": 1,
+    "maxSize": 4
+  },
+  "buildRules": {
+    "mustBeOriginal": true,
+    "mustBeBuiltDuringHackathon": true,
+    "openSourceLibrariesAllowed": true,
+    "apisAllowed": true,
+    "workingDemoRequired": true,
+    "plagiarismDisqualification": true
+  },
+  "tracks": [
+    "AI Agents & Automation",
+    "Healthcare AI",
+    "Education AI",
+    "Productivity AI",
+    "Generative AI",
+    "Sustainability AI",
+    "Open Innovation"
+  ],
+  "submissionRequirements": [
+    "Project Title",
+    "Project Description",
+    "GitHub Repository",
+    "Demo Video",
+    "Screenshots",
+    "Technologies Used",
+    "Team Information"
+  ],
+  "optionalSubmissionItems": [
+    "Presentation deck",
+    "Live demo link"
+  ],
+  "judgingCriteria": [
+    {
+      "label": "Innovation",
+      "weight": 30,
+      "officialMeaning": "How unique and creative the idea is, including originality and problem-solving approach."
+    },
+    {
+      "label": "Technical Complexity",
+      "weight": 25,
+      "officialMeaning": "Evaluation of implementation quality, AI integration, architecture, APIs, and technical execution."
+    },
+    {
+      "label": "Real-world Impact",
+      "weight": 20,
+      "officialMeaning": "How effectively the solution solves real-world problems and its practical usefulness."
+    },
+    {
+      "label": "UI/UX",
+      "weight": 15,
+      "officialMeaning": "Assessment of design quality, user experience, accessibility, and overall interface."
+    },
+    {
+      "label": "Presentation",
+      "weight": 10,
+      "officialMeaning": "Quality of demo, documentation, explanation, and clarity of project presentation."
+    }
+  ],
+  "publicState": {
+    "projectGallery": "not usable for direct competitor inspection on 2026-06-04 public refresh; refresh again before submission",
+    "participantCount": "70 observed on Devpost public overview/resources navigation during 2026-06-04 refresh; treat as volatile",
+    "directCompetitorInspection": "not available from public indexed pages until the gallery exposes submitted projects"
+  },
+  "sourceNotes": [
+    "Devpost overview confirmed deadline, requirements, tracks, prizes, judges, and criteria on the 2026-06-04 refresh.",
+    "Devpost Rules lists Hackathon Begins as 2026-06-01; Devpost Resources / official site content lists 2026-05-29. Treat 2026-06-01 as the safer build-start gate.",
+    "Devpost overview and Rules list the deadline as 2026-07-05 17:00 IST; the official landing bundle was observed with a 17:30 IST note. Treat 17:00 IST as the safer submission cutoff.",
+    "Rules and requirements must be refreshed immediately before final Devpost submission."
+  ]
+}
